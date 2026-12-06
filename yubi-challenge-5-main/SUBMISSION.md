@@ -1,8 +1,13 @@
 # Problem 5 – Autonomous Portfolio Management System
 
 **Candidate Name:** Aryan Warekar 
+
 **Institution:** Vellore Institute of Technology
+
 **Roll/Registration No.:** 23BSA10030
+
+**Repo. Link:**https://github.com/Aryan522-png/yubi-challenge-5-main/tree/main/yubi-challenge-5-main
+
 
 ## 1. Problem Definition
 Manage 50 client accounts for a simulated two years (504 trading days) with zero compliance breaches and zero unsuitable trades. Each client has a hard Investment Policy Statement (IPS): risk tolerance, exclusions, credit floor, position/sector caps, asset-class bands, liquidity buffer. Breaches also arise passively (price moves), from client events and from stress, so the goal needs prevention, repair and proof.
