@@ -1,0 +1,11 @@
+[project]
+name = "yubi-pm"
+version = "1.0.0"
+description = "Yubi Challenge - Problem 5: Autonomous Portfolio Management System"
+requires-python = ">=3.12,<3.13"
+dependencies = []          # runtime is pure standard library by design
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

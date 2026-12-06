@@ -1,0 +1,5 @@
+# Runtime is pure standard library. Only the test runner is a dependency; fully pinned.
+pytest==8.3.3
+iniconfig==2.3.1
+packaging==26.3
+pluggy==1.7.0
