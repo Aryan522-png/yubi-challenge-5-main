@@ -6,7 +6,7 @@
 
 **Roll/Registration No.:** 23BSA10030
 
-**Repo. Link:**https://github.com/Aryan522-png/yubi-challenge-5-main/tree/main/yubi-challenge-5-main
+**Repository Link :**https://github.com/Aryan522-png/yubi-challenge-5-main/tree/main/yubi-challenge-5-main
 
 
 ## 1. Problem Definition
